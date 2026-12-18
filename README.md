@@ -4,7 +4,7 @@ Site institucional da CapitalCred para apresentar serviços de crédito consigna
 
 ![Capa do projeto CapitalCred](.github/cover.png)
 
-[Acessar o site](https://www.capitalcredgyn.com/)
+[Prévia da versão Next.js](https://capital-cred-site.vercel.app/) · [Site institucional](https://www.capitalcredgyn.com/)
 
 ## O que o projeto entrega
 
