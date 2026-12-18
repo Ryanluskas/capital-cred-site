@@ -1,6 +1,18 @@
 # CapitalCred
 
-Site institucional em Next.js App Router, React e TypeScript. A versão local vem com indexação desativada e os envios do formulário dependem de um destino configurado.
+Site institucional da CapitalCred para apresentar serviços de crédito consignado em Goiânia e receber solicitações de simulação. A aplicação usa Next.js App Router, React e TypeScript.
+
+![Capa do projeto CapitalCred](.github/cover.png)
+
+[Acessar o site](https://www.capitalcredgyn.com/)
+
+## O que o projeto entrega
+
+- Páginas sobre as modalidades de crédito, o processo de atendimento e as dúvidas frequentes.
+- Formulário de solicitação com registro da versão de consentimento e integração configurável para o destino de leads.
+- Contato por WhatsApp como alternativa quando o formulário estiver indisponível.
+
+A versão local vem com indexação desativada. Os envios do formulário dependem de um destino configurado.
 
 ## Executar localmente
 
